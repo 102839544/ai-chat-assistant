@@ -102,7 +102,7 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 ## 📧 联系方式
 
-- GitHub Issues: https://github.com/[你的用户名]/ai-chat-assistant/issues
+- GitHub Issues: https://github.com/102839544/ai-chat-assistant/issues
 
 ---
 
